@@ -12,7 +12,7 @@ export default function Navbar() {
         
         {/* Logo */}
         <Link
-          href="/"
+          href="#"
           className="text-2xl font-bold text-orange-600"
         >
           🍽️ Peruchi Wadi
@@ -21,7 +21,7 @@ export default function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden items-center gap-8 md:flex">
           <Link
-            href="/"
+            href="#"
             className="font-medium text-gray-700 transition hover:text-orange-600"
           >
             Home
